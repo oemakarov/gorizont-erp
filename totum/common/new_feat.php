@@ -43,4 +43,11 @@ class NewFeat
         }
         return false;
     }
+
+    public static function duplicate_new(array $row, array $overrides = []): array
+    {
+        $copy = $row;
+        unset($copy['id']);
+        return array_merge($copy, $overrides);
+    }
 }
