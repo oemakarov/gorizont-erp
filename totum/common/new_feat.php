@@ -94,4 +94,12 @@ class NewFeat
     {
         return ['statement' => $statement, 'params' => $params];
     }
+
+    public static function applySql_new(array $rows, array $sql): array
+    {
+        if (empty($sql)) {
+            return $rows;
+        }
+        return $rows;
+    }
 }
