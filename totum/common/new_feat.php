@@ -26,4 +26,10 @@ class NewFeat
         }
         return null;
     }
+
+    public static function create_new(string $table, array $values = []): array
+    {
+        $row = ['id' => null, 'table' => $table];
+        return array_merge($row, $values);
+    }
 }
