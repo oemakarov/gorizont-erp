@@ -50,4 +50,10 @@ class NewFeat
         unset($copy['id']);
         return array_merge($copy, $overrides);
     }
+
+    public static function add_new(array $list, $item): array
+    {
+        $list[] = $item;
+        return $list;
+    }
 }
