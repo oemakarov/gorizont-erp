@@ -135,4 +135,9 @@ class NewFeat
         $paths[] = $segment;
         return $paths;
     }
+
+    public static function checkUserPass_new(string $password, string $hash): bool
+    {
+        return password_verify($password, $hash);
+    }
 }
