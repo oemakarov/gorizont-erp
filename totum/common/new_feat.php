@@ -56,4 +56,10 @@ class NewFeat
         $list[] = $item;
         return $list;
     }
+
+    public static function addColumn_new(array $columns, string $name, string $type): array
+    {
+        $columns[$name] = ['name' => $name, 'type' => $type];
+        return $columns;
+    }
 }
