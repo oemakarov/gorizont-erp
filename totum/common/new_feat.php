@@ -16,4 +16,14 @@ class NewFeat
         }
         return array_values(array_filter($rows, $filter));
     }
+
+    public static function getById_new(array $rows, $id): ?array
+    {
+        foreach ($rows as $row) {
+            if (($row['id'] ?? null) == $id) {
+                return $row;
+            }
+        }
+        return null;
+    }
 }
