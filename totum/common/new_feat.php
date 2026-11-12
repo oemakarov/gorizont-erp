@@ -74,4 +74,9 @@ class NewFeat
         unset($tables[$name]);
         return $tables;
     }
+
+    public static function getColumn_new(array $row, string $key, $default = null)
+    {
+        return $row[$key] ?? $default;
+    }
 }
