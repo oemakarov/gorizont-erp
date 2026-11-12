@@ -62,4 +62,10 @@ class NewFeat
         $columns[$name] = ['name' => $name, 'type' => $type];
         return $columns;
     }
+
+    public static function dropColumn_new(array $columns, string $name): array
+    {
+        unset($columns[$name]);
+        return $columns;
+    }
 }
