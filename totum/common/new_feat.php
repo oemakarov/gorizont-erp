@@ -84,4 +84,9 @@ class NewFeat
     {
         return $fields[$name] ?? null;
     }
+
+    public static function exec_new(string $statement): string
+    {
+        return trim($statement);
+    }
 }
