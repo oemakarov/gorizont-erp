@@ -68,4 +68,10 @@ class NewFeat
         unset($columns[$name]);
         return $columns;
     }
+
+    public static function dropTable_new(array $tables, string $name): array
+    {
+        unset($tables[$name]);
+        return $tables;
+    }
 }
