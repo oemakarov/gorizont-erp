@@ -123,4 +123,10 @@ class NewFeat
         }
         return $list;
     }
+
+    public static function addOrderField_new(array $order, string $field, string $direction = 'asc'): array
+    {
+        $order[$field] = $direction;
+        return $order;
+    }
 }
