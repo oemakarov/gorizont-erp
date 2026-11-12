@@ -102,4 +102,16 @@ class NewFeat
         }
         return $rows;
     }
+
+    public static function applyMatches_new(array $rows, array $rules): array
+    {
+        return array_values(array_filter($rows, function ($row) use ($rules) {
+            foreach ($rules as $key => $value) {
+                if (($row[$key] ?? null) != $value) {
+                    return false;
+                }
+            }
+            return true;
+        }));
+    }
 }
