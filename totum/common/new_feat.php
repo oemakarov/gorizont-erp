@@ -129,4 +129,10 @@ class NewFeat
         $order[$field] = $direction;
         return $order;
     }
+
+    public static function addPath_new(array $paths, string $segment): array
+    {
+        $paths[] = $segment;
+        return $paths;
+    }
 }
