@@ -114,4 +114,13 @@ class NewFeat
             return true;
         }));
     }
+
+    public static function calculateSelectList_new(array $items): array
+    {
+        $list = [];
+        foreach ($items as $value => $label) {
+            $list[] = ['value' => $value, 'label' => $label];
+        }
+        return $list;
+    }
 }
