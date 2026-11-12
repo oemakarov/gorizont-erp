@@ -79,4 +79,9 @@ class NewFeat
     {
         return $row[$key] ?? $default;
     }
+
+    public static function getField_new(array $fields, string $name): ?array
+    {
+        return $fields[$name] ?? null;
+    }
 }
