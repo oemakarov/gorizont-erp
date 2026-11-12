@@ -32,4 +32,15 @@ class NewFeat
         $row = ['id' => null, 'table' => $table];
         return array_merge($row, $values);
     }
+
+    public static function delete_new(array &$rows, $id): bool
+    {
+        foreach ($rows as $index => $row) {
+            if (($row['id'] ?? null) == $id) {
+                unset($rows[$index]);
+                return true;
+            }
+        }
+        return false;
+    }
 }
