@@ -89,4 +89,9 @@ class NewFeat
     {
         return trim($statement);
     }
+
+    public static function executePrepared_new(string $statement, array $params = []): array
+    {
+        return ['statement' => $statement, 'params' => $params];
+    }
 }
