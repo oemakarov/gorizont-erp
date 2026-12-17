@@ -226,4 +226,9 @@ class NewFeat
     {
         return ($user['id'] ?? null) == $creatorId;
     }
+
+    public static function loadRow_new(array $rows, $id, array $default = []): array
+    {
+        return $rows[$id] ?? $default;
+    }
 }
