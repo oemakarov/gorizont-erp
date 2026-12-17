@@ -157,4 +157,10 @@ class NewFeat
         $user['id'] = $userId;
         return $user;
     }
+
+    public static function createIndex_new(array $indexes, string $name, array $columns): array
+    {
+        $indexes[$name] = $columns;
+        return $indexes;
+    }
 }
