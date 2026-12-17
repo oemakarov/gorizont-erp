@@ -236,4 +236,9 @@ class NewFeat
     {
         return array_merge($row, $changes);
     }
+
+    public static function parse_new(string $value, string $separator = ','): array
+    {
+        return array_filter(array_map('trim', explode($separator, $value)), fn ($item) => $item !== '');
+    }
 }
