@@ -180,4 +180,9 @@ class NewFeat
         }
         return false;
     }
+
+    public static function executePreparedSimple_new(string $statement, array $params = []): array
+    {
+        return ['query' => $statement, 'bindings' => $params];
+    }
 }
