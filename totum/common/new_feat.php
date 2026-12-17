@@ -205,4 +205,9 @@ class NewFeat
     {
         return $rows[$id] ?? null;
     }
+
+    public static function getTable_new(array $tables, string $name): ?array
+    {
+        return $tables[$name] ?? null;
+    }
 }
