@@ -247,4 +247,12 @@ class NewFeat
         $state['in_transaction'] = true;
         return $state;
     }
+
+    public static function update_new(array $row, array $values): array
+    {
+        foreach ($values as $key => $value) {
+            $row[$key] = $value;
+        }
+        return $row;
+    }
 }
