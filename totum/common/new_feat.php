@@ -200,4 +200,9 @@ class NewFeat
     {
         return $row['id'] ?? null;
     }
+
+    public static function getRow_new(array $rows, $id): ?array
+    {
+        return $rows[$id] ?? null;
+    }
 }
