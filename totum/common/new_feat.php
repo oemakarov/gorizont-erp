@@ -140,4 +140,9 @@ class NewFeat
     {
         return password_verify($password, $hash);
     }
+
+    public static function actionInsert_new(array $row, array $data): array
+    {
+        return array_merge($row, $data);
+    }
 }
