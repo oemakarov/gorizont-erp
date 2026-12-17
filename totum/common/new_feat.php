@@ -221,4 +221,9 @@ class NewFeat
         $rows[] = $row;
         return $rows;
     }
+
+    public static function isCreator_new(array $user, int $creatorId): bool
+    {
+        return ($user['id'] ?? null) == $creatorId;
+    }
 }
