@@ -169,4 +169,15 @@ class NewFeat
         $tables[$name] = ['columns' => $columns];
         return $tables;
     }
+
+    public static function deleteById_new(array &$rows, $id): bool
+    {
+        foreach ($rows as $index => $row) {
+            if (($row['id'] ?? null) == $id) {
+                unset($rows[$index]);
+                return true;
+            }
+        }
+        return false;
+    }
 }
