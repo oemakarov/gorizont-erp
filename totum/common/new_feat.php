@@ -241,4 +241,10 @@ class NewFeat
     {
         return array_filter(array_map('trim', explode($separator, $value)), fn ($item) => $item !== '');
     }
+
+    public static function transactionStart_new(array $state): array
+    {
+        $state['in_transaction'] = true;
+        return $state;
+    }
 }
