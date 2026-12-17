@@ -195,4 +195,9 @@ class NewFeat
     {
         return $source[$key] ?? $default;
     }
+
+    public static function getId_new(array $row)
+    {
+        return $row['id'] ?? null;
+    }
 }
