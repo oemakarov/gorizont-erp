@@ -163,4 +163,10 @@ class NewFeat
         $indexes[$name] = $columns;
         return $indexes;
     }
+
+    public static function createTable_new(array $tables, string $name, array $columns = []): array
+    {
+        $tables[$name] = ['columns' => $columns];
+        return $tables;
+    }
 }
