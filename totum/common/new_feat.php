@@ -190,4 +190,9 @@ class NewFeat
     {
         return $config[$key] ?? $default;
     }
+
+    public static function getData_new(array $source, string $key, $default = null)
+    {
+        return $source[$key] ?? $default;
+    }
 }
