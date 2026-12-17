@@ -231,4 +231,9 @@ class NewFeat
     {
         return $rows[$id] ?? $default;
     }
+
+    public static function modify_new(array $row, array $changes): array
+    {
+        return array_merge($row, $changes);
+    }
 }
