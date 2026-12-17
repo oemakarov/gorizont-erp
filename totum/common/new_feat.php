@@ -185,4 +185,9 @@ class NewFeat
     {
         return ['query' => $statement, 'bindings' => $params];
     }
+
+    public static function getConfig_new(array $config, string $key, $default = null)
+    {
+        return $config[$key] ?? $default;
+    }
 }
