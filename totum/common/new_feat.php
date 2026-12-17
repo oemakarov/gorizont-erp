@@ -151,4 +151,10 @@ class NewFeat
         $formats[$name] = $template;
         return $formats;
     }
+
+    public static function asUser_new(array $user, int $userId): array
+    {
+        $user['id'] = $userId;
+        return $user;
+    }
 }
