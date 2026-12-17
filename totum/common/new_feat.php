@@ -145,4 +145,10 @@ class NewFeat
     {
         return array_merge($row, $data);
     }
+
+    public static function addFormat_new(array $formats, string $name, string $template): array
+    {
+        $formats[$name] = $template;
+        return $formats;
+    }
 }
