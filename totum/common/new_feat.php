@@ -215,4 +215,10 @@ class NewFeat
     {
         return $users[$id] ?? null;
     }
+
+    public static function insertPrepared_new(array $rows, array $row): array
+    {
+        $rows[] = $row;
+        return $rows;
+    }
 }
