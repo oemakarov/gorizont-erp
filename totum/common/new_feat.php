@@ -210,4 +210,9 @@ class NewFeat
     {
         return $tables[$name] ?? null;
     }
+
+    public static function getUser_new(array $users, int $id): ?array
+    {
+        return $users[$id] ?? null;
+    }
 }
